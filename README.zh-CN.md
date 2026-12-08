@@ -99,6 +99,7 @@
 | **MQuAKE** | 编辑的多跳涟漪效应 | [论文](https://arxiv.org/abs/2305.14795) |
 | **TOFU** | 遗忘集 vs 保留集的权衡 | [论文](https://arxiv.org/abs/2401.06121) |
 | **WMDP** | 危险知识的移除 | [论文](https://arxiv.org/abs/2403.03218) |
+| **Bench-DoReMi** | LLM 直接改权重修复有故障的领域分类器：修掉故障、保住其他准确率（预印本） | [论文](https://arxiv.org/abs/2612.04093) |
 
 ## 陷阱与安全
 
