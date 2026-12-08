@@ -109,6 +109,7 @@ Two companions make the triangle:
 | **MQuAKE** | Multi-hop ripple effects of an edit | [paper](https://arxiv.org/abs/2305.14795) |
 | **TOFU** | Forget-set vs retain-set tradeoff | [paper](https://arxiv.org/abs/2401.06121) |
 | **WMDP** | Hazardous-knowledge removal | [paper](https://arxiv.org/abs/2403.03218) |
+| **Bench-DoReMi** | LLM repair of faulty domain classifiers by direct weight edits: fix the fault, keep other accuracy (preprint) | [paper](https://arxiv.org/abs/2612.04093) |
 
 ## Pitfalls and safety
 
