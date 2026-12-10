@@ -83,6 +83,7 @@ Two companions make the triangle:
 | 2023 | [Representation Engineering](https://arxiv.org/abs/2310.01405) | Top-down: read and steer "truth", "honesty", "fairness" directions. |
 | 2023 | [CAA](https://arxiv.org/abs/2312.06681) | Contrastive activation addition steers persona and behavior at inference. |
 | 2024 | [Refusal is a single direction](https://arxiv.org/abs/2406.11717) · [abliterator](https://github.com/FailSpy/abliterator) | One direction mediates refusal — and ablating it from weights unlocks it. The canonical *weight-side* steering result. |
+| 2025 | [heretic](https://github.com/p-e-w/heretic) | Abliteration at consumer scale: scorer plugins plus an Optuna-driven search over an arbitrary-rank ablation (ARA) modifier; ships byte-reproducible edit manifests (the "Grimoire"). Archived 2026-11-28; still the category's flagship tool. |
 | 2026 | [How Far Can You Steer?](https://arxiv.org/abs/2611.06001) | Behavior-capability frontiers of contrastive steering — where steering stops being free. |
 
 ## Task arithmetic and merging

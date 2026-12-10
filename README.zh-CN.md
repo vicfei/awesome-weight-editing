@@ -73,6 +73,7 @@
 | 2023 | [Representation Engineering](https://arxiv.org/abs/2310.01405) | 自上而下：读取并操纵"诚实""公平"等表征方向。 |
 | 2023 | [CAA](https://arxiv.org/abs/2312.06681) | 对比激活加法在推理时转向人设与行为。 |
 | 2024 | [拒绝是单一方向](https://arxiv.org/abs/2406.11717) · [abliterator](https://github.com/FailSpy/abliterator) | 一个方向中介拒绝行为——从权重中消融它即可解除。权重侧转向的标志性结果。 |
+| 2025 | [heretic](https://github.com/p-e-w/heretic) | 消融改造的消费级工具：scorer 插件 + Optuna 搜索驱动任意秩消融（ARA）modifier；附带字节级可复现编辑清单（"Grimoire"）。2026-11-28 已归档，仍是该品类的旗舰工具。 |
 | 2026 | [How Far Can You Steer?](https://arxiv.org/abs/2611.06001) | 对比转向的行为-能力边界——转向在哪里不再免费。 |
 
 ## 任务算术与合并
